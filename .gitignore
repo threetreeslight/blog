@@ -18,3 +18,4 @@
 
 # Environment
 .envrc
+/blog/.hugo_build.lock

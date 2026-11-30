@@ -1,5 +1,5 @@
 baseURL = "https://threetreeslight.com"
-languageCode = "ja-JP"
+locale = "ja-JP"
 title = "iii threetreeslight"
 
 # https://themes.gohugo.io/hemingway2/
@@ -8,10 +8,14 @@ theme = "hemingway2"
 description = "This is threetreeslight."
 keywords = ["startup,programming"]
 
-pygmentsUseClasses = true
-pygmentsCodeFences = true
 
 enableEmoji = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+noClasses = false
 
 [taxonomies]
 tag = "tags"

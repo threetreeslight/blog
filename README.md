@@ -1,43 +1,30 @@
 # Blog
 
-[![CircleCI](https://circleci.com/gh/threetreeslight/blog/tree/master.svg?style=svg)](https://circleci.com/gh/threetreeslight/blog/tree/master)
-
-## TODO
-
-- [ ] Use istio for blog
-- [ ] Apply kubernates yamls automatically by `kubectl apply -f ./kubernates --prune` on circleci, when yaml has changed
-- [ ] Apply kubernates secret automatically
-- [ ] host statis site on busy box and share volume. nginx mount this. we'll use nginx conf by configmap
-- [ ] Change arrangement strategy of blog pod to place each host. Because I want to reduce downtime when cluster upgrade.
-
-## Archtecture Overview
-
-![](/docs/architecture.png)
-
-https://drive.google.com/file/d/1cD5BMx5KF-GnfHX4Rya_XkNtKMQQiY6c/view?usp=sharing
+[Hugo](https://gohugo.io) で生成した静的サイトを GitHub Pages で公開する。
 
 ## Getting Started
 
-Run hugo server
-
 ```sh
-docker-compose up site
+docker compose up site
 open http://localhost:1313
 ```
 
-## ToC
+## Hugo のバージョン
 
-- [Getting Started for Infra](docs/getting-started-for-infra.md)
-  - [app](docs/infra/app.md)
-  - [monitoring-system](docs/infra/monitoring-system.md)
-  - [istio-system](docs/infra/istio-system.md)
-- blog-cluster
-  - [workload](https://console.cloud.google.com/kubernetes/workload?authuser=0&project=threetreeslight&workload_list_tablesize=50&workload_list_tablequery=%255B%257B_22k_22_3A_22is_system_22_2C_22t_22_3A10_2C_22v_22_3A_22_5C_22false_5C_22_22_2C_22s_22_3Atrue%257D_2C%257B_22k_22_3A_22metadata%252FclusterReference%252Fname_22_2C_22t_22_3A10_2C_22v_22_3A_22_5C_22blog-cluster_5C_22_22_2C_22s_22_3Atrue%257D%255D)
-  - [service](https://console.cloud.google.com/kubernetes/discovery?authuser=0&project=threetreeslight&service_list_tablesize=50&service_list_tablequery=%255B%257B_22k_22_3A_22is_system_22_2C_22t_22_3A10_2C_22v_22_3A_22_5C_22false_5C_22_22_2C_22s_22_3Atrue%257D_2C%257B_22k_22_3A_22metadata%252FclusterReference%252Fname_22_2C_22t_22_3A10_2C_22v_22_3A_22_5C_22blog-cluster_5C_22_22%257D%255D)
+次の 2 か所で指定している。更新するときは両方そろえる。
 
-## Other usage
+- `docker-compose.yml` (`image: ghcr.io/gohugoio/hugo:vX.Y.Z`)
+- `.github/workflows/deploy.yml` (`HUGO_VERSION`)
 
-```console
-$ gcloud auth list
-$ kubectl config current-context
-```
+## テーマ
+
+`blog/themes/hemingway2` はリポジトリに直接含めている (submodule ではない)。元リポジトリ (gitlab.com/beli3ver/hemingway2) は取得できなくなったため、GitHub の mirror (heffjos/hemingway2) の `c66fd32` を取り込み、最新の Hugo 向けにテンプレートを修正した。
+
+## Deploy
+
+master への push で GitHub Actions (`.github/workflows/deploy.yml`) が `hugo` でビルドし、`blog/public` を GitHub Pages にデプロイする。
+
+初回のみ:
+
+- Settings → Pages → Source を **GitHub Actions** にする
+- Custom domain に `threetreeslight.com` を設定し、DNS を GitHub Pages 向けに切り替える (`blog/static/CNAME` はビルド成果物に含まれる)
