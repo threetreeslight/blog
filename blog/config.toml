@@ -2,8 +2,8 @@ baseURL = "https://blog.threetreeslight.com"
 locale = "ja-JP"
 title = "iii threetreeslight"
 
-# https://themes.gohugo.io/hemingway2/
-theme = "hemingway2"
+# https://themes.gohugo.io/themes/etch/
+theme = "etch"
 
 description = "This is threetreeslight."
 keywords = ["startup,programming"]
@@ -22,25 +22,54 @@ tag = "tags"
 category = "categories"
 
 [params]
+description = "This is threetreeslight."
+copyright = "Copyright © threetreeslight"
+dark = "auto"
+highlight = true
+mainSections = ["posts"]
 
-[params.highlight]
-style = "github"
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "posts"
+    title = "posts"
+    url = "/"
+    weight = 10
 
-[[params.social]]
-url = "https://github.com/threetreeslight"
-fa_icon = "fa-github"
+  [[menu.main]]
+    identifier = "about"
+    name = "about"
+    title = "about"
+    url = "/about/"
+    weight = 20
 
-[[params.social]]
-url = "https://twitter.com/threetreeslight"
-fa_icon = "fa-twitter"
+  [[menu.main]]
+    identifier = "github"
+    name = "github"
+    title = "github"
+    url = "https://github.com/threetreeslight"
+    weight = 30
 
-[[params.social]]
-url = "https://www.linkedin.com/in/akiramiki"
-fa_icon = "fa-linkedin-square"
+  [[menu.main]]
+    identifier = "twitter"
+    name = "twitter"
+    title = "twitter"
+    url = "https://twitter.com/threetreeslight"
+    weight = 40
 
-[[params.social]]
-url = "/index.xml"
-fa_icon = "fa-rss"
+  [[menu.main]]
+    identifier = "linkedin"
+    name = "linkedin"
+    title = "linkedin"
+    url = "https://www.linkedin.com/in/akiramiki"
+    weight = 50
+
+  [[menu.main]]
+    identifier = "rss"
+    name = "rss"
+    title = "rss"
+    url = "/index.xml"
+    weight = 60
 
 [permalinks]
   posts = "posts/:year/:month/:day/:title"
