@@ -15,4 +15,4 @@ NSIntegerはプリミティブはオブジェクトではないので、NSDictio
 
 詳しくは、BOOL値についての記事を参照。
 
-[[Objective-c][iOS]Jsonレスポンスからbool値を取り出す方法](http://threetreeslight.com/post/79966068804/objective-c-ios-json-bool)
+[[Objective-c][iOS]Jsonレスポンスからbool値を取り出す方法](https://blog.threetreeslight.com/post/79966068804/objective-c-ios-json-bool)

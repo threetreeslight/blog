@@ -27,7 +27,7 @@ safariよりtestflightへアクセスし、ログイン
 
 ## 3. generate IPA file and Upload
 
-[Apple developer登録とデバイスの登録](http://threetreeslight.com/post/73186816257/iphone-application)は終わっている前提で進めます。
+[Apple developer登録とデバイスの登録](https://blog.threetreeslight.com/post/73186816257/iphone-application)は終わっている前提で進めます。
 
 Apple developerにて、AdHock用Distribution Profileを作成してdownloadします。
 

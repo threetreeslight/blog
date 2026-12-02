@@ -23,7 +23,7 @@ ReproのVP of Engineeringとして、グローバル進出を見据えイケて�
 
 # Info
 
-- [Blog](https://threetreeslight.com/)
+- [Blog](https://blog.threetreeslight.com/)
 - [Github](https://github.com/threetreeslight)
 - [linkedin](https://www.linkedin.com/in/akiramiki/)
 - [Qiita](https://qiita.com/threetreesLight)

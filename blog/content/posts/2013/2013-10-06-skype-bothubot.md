@@ -19,7 +19,7 @@ nodeがインストールされていない場合は、ここ [Installing Node a
 
 boxenでセットアップするのが個人的なおすすめです。
 
-[Boxenを利用したMacのセットアップ](http://threetreeslight.com/post/58009785849/boxen-mac)
+[Boxenを利用したMacのセットアップ](https://blog.threetreeslight.com/post/58009785849/boxen-mac)
 
 Install
 -------

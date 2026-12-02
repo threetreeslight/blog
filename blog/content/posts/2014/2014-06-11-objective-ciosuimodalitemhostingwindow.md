@@ -8,7 +8,7 @@ swift盛んな今も、頑張ってobjective-cやります。
 
 UIAlertView表示時のkeywindowは、一時的に_UIModalItemHostingWindowとなり既存のwindowがkeyWindowから外れてしまいます。
 
-その_UIModalItemHostingWindowから何時解放されるのかを、前に調べた [[Objective-c][iOS]UIAlertView表示時におけるUIWindowの挙動](http://threetreeslight.com/post/82567798020/objective-c-ios-uialertview-uiwindow)に引き続き、をもう少し調べました。
+その_UIModalItemHostingWindowから何時解放されるのかを、前に調べた [[Objective-c][iOS]UIAlertView表示時におけるUIWindowの挙動](https://blog.threetreeslight.com/post/82567798020/objective-c-ios-uialertview-uiwindow)に引き続き、をもう少し調べました。
 
 ## 仕込み
 

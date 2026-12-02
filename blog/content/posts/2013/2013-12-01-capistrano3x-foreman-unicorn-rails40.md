@@ -25,7 +25,7 @@ cap deploy時にforeman経由でunicornを起動するコマンドをexport、�
 
 capistrano3.xとrailsの設定はこちらを参考下さい。
 
-[capistrano 3.x系を使ってrailsをデプロイ](http://threetreeslight.com/post/68344998681/capistrano-3-x-rails)
+[capistrano 3.x系を使ってrailsをデプロイ](https://blog.threetreeslight.com/post/68344998681/capistrano-3-x-rails)
 
 
 

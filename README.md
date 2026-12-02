@@ -17,8 +17,3 @@ open http://localhost:1313
 ## Deploy
 
 main への push で GitHub Actions (`.github/workflows/deploy.yml`) が `hugo` でビルドし、`blog/public` を GitHub Pages にデプロイする。
-
-初回のみ:
-
-- Settings → Pages → Source を **GitHub Actions** にする
-- Custom domain に `threetreeslight.com` を設定し、DNS を GitHub Pages 向けに切り替える (`blog/static/CNAME` はビルド成果物に含まれる)

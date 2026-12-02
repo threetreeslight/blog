@@ -9,7 +9,7 @@ categories = ["programming"]
 
 現在の通知
 
-![](https://threetreeslight.com/images/blog/2018/07/2018-07-01-gke-prometheus-slack.png)
+![](/images/blog/2018/07/2018-07-01-gke-prometheus-slack.png)
 
 1. 通知情報が不足している
 1. recover状態が通知されない

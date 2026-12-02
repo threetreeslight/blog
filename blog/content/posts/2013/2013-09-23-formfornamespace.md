@@ -6,7 +6,7 @@ title = "form_for利用時に、namespace付きのコントローラーに飛ば
 +++
 ちょいと前に、特定のコントローラーアクションに飛ばしたいという方法を紹介しましたが、
 
-[form_forの処理を別のcontrollerに飛ばしたいとき](http://threetreeslight.com/post/61956227732/form-for-controller)
+[form_forの処理を別のcontrollerに飛ばしたいとき](https://blog.threetreeslight.com/post/61956227732/form-for-controller)
 
 updateとcreateアクションをよしなに制御してくれるform_for methodの利点生かしきれてないよね？
 

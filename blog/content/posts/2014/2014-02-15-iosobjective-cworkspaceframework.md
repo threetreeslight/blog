@@ -76,7 +76,7 @@ xcodeprojの要領と同じです。
 
 ## frameworkとデバッグ用projectを作成
 
-[[ios][objectiv-c]frameworkの作成](http://threetreeslight.com/post/76214786264/ios-objectiv-c-framework)に習ってFoo projectを作ります。
+[[ios][objectiv-c]frameworkの作成](https://blog.threetreeslight.com/post/76214786264/ios-objectiv-c-framework)に習ってFoo projectを作ります。
 
 パスはFooWork配下です。
 
@@ -142,7 +142,7 @@ Bar projectはFoo frameworkを利用するので、
 
 詳しくはこちら。
 
-[[ios][objective-c] static library(.a)やframeworkにおけるカテゴリ利用における注意点](http://threetreeslight.com/post/76303615487/ios-objective-c-static)
+[[ios][objective-c] static library(.a)やframeworkにおけるカテゴリ利用における注意点](https://blog.threetreeslight.com/post/76303615487/ios-objective-c-static)
 
 
 ## build

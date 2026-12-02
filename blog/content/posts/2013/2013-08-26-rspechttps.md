@@ -15,7 +15,7 @@ userのloginとかcontact formとか基本的にhttpsで通信すると思いま
 
 [request.env['HTTPS'] = 'on' leads to NoMethodError](https://github.com/rspec/rspec-rails/issues/616)
 
-また、[rspecにおけるbasic auth対応](http://threetreeslight.com/post/59357292457/rspec-basic-auth)の方法によるbasic auth方法を利用している場合は、
+また、[rspecにおけるbasic auth対応](https://blog.threetreeslight.com/post/59357292457/rspec-basic-auth)の方法によるbasic auth方法を利用している場合は、
 
 	@env["HTTPS"] = 'on'
 	get root_contact_path, {}, @env
