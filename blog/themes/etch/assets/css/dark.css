@@ -47,6 +47,6 @@ html[data-theme="dark"] main#content header#post-header div {
 }
 
 
-html[data-theme="dark"] #theme-toggle {
+html[data-theme="dark"] header#banner #theme-toggle {
     color: #cccccc;
 }

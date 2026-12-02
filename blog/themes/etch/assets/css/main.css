@@ -19,7 +19,20 @@ body {
 }
 
 header#banner {
+    position: relative;
     margin: 25px 0;
+}
+
+header#banner .banner-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header#banner #theme-toggle {
+    font-size: 1.05em;
+    text-transform: lowercase;
+    color: #454545;
 }
 
 header#banner a {
@@ -32,14 +45,14 @@ header#banner a:hover {
 }
 
 header#banner h2 {
-    display: inline;
+    display: block;
     font-size: 21px;
     font-size: 2.1rem;
-    margin: 0 8px 0 0;
+    margin: 0 0 4px 0;
 }
 
 header#banner nav {
-    display: inline-block;
+    display: block;
 }
 
 header#banner nav ul {
@@ -52,7 +65,7 @@ header#banner nav ul {
 
 header#banner nav ul li {
     display: inline;
-    margin: 0 3px;
+    margin: 0 6px 0 0;
 }
 
 header#banner nav ul li a {
@@ -124,12 +137,20 @@ main#content ul#posts li {
 main#content ul#posts small {
     font-size: 0.8em;
     color: #767676;
+    flex: none;
     margin-right: 10px;
     font-variant-numeric: tabular-nums;
 }
 
 main#content ul#posts li a {
+    display: flex;
+    align-items: baseline;
     text-decoration: none;
+}
+
+main#content ul#posts li a .title {
+    flex: 1;
+    min-width: 0;
 }
 
 main#content ul#posts li a:hover {
@@ -280,15 +301,4 @@ footer#footer {
     font-weight: 400;
     color: #b3b3b3;
     margin: 40px 0;
-}
-
-#theme-toggle {
-    background: none;
-    border: 0;
-    padding: 0;
-    margin-top: 8px;
-    font: inherit;
-    font-size: 1.4rem;
-    color: #313a3d;
-    cursor: pointer;
 }
