@@ -5,16 +5,10 @@
 ## Getting Started
 
 ```sh
-docker compose up site
+brew install hugo
+hugo server -D -s blog
 open http://localhost:1313
 ```
-
-## Hugo のバージョン
-
-次の 2 か所で指定している。更新するときは両方そろえる。
-
-- `docker-compose.yml` (`image: ghcr.io/gohugoio/hugo:vX.Y.Z`)
-- `.github/workflows/deploy.yml` (`HUGO_VERSION`)
 
 ## テーマ
 

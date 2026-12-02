@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  HUGO_VERSION: 0.170.1
+  HUGO_VERSION: 0.171.0
 
 jobs:
   build:
