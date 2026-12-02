@@ -124,7 +124,8 @@ main#content ul#posts li {
 main#content ul#posts small {
     font-size: 0.8em;
     color: #767676;
-    margin-left: 10px;
+    margin-right: 10px;
+    font-variant-numeric: tabular-nums;
 }
 
 main#content ul#posts li a {
@@ -279,4 +280,15 @@ footer#footer {
     font-weight: 400;
     color: #b3b3b3;
     margin: 40px 0;
+}
+
+#theme-toggle {
+    background: none;
+    border: 0;
+    padding: 0;
+    margin-top: 8px;
+    font: inherit;
+    font-size: 1.4rem;
+    color: #313a3d;
+    cursor: pointer;
 }

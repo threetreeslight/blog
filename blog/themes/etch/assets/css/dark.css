@@ -1,53 +1,52 @@
-{{ if not (eq .Site.Params.dark "on") -}}
-@media (prefers-color-scheme: dark) {
-{{ end -}}
-html {
+html[data-theme="dark"] {
     scrollbar-color: #6c6c6c #2e2e2e;
 }
 
-body {
+html[data-theme="dark"] body {
     color: #ebebeb;
     background: #121212;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
 
-header#banner a {
+html[data-theme="dark"] header#banner a {
     color: #e0e0e0;
     text-decoration: none;
 }
 
-header#banner nav ul li a {
+html[data-theme="dark"] header#banner nav ul li a {
     color: #cccccc;
 }
 
-main#content a {
+html[data-theme="dark"] main#content a {
     color: #00b1ed;
 }
 
-main#content p {
+html[data-theme="dark"] main#content p {
     color: #f5f5f5;
 }
 
-main#content hr {
+html[data-theme="dark"] main#content hr {
     background: #5c5c5c;
 }
 
-main#content #toc h4 {
+html[data-theme="dark"] main#content #toc h4 {
     color: #d4d4d4;
 }
 
-main#content ul#posts small {
+html[data-theme="dark"] main#content ul#posts small {
     color: #a7a7a7;
 }
 
-main#content ul#posts li a:hover {
+html[data-theme="dark"] main#content ul#posts li a:hover {
     color: #21c7ff;
 }
 
-main#content header#post-header div {
+html[data-theme="dark"] main#content header#post-header div {
     color: #a7a7a7;
 }
-{{- if not (eq .Site.Params.dark "on") -}}
+
+
+html[data-theme="dark"] #theme-toggle {
+    color: #cccccc;
 }
-{{- end -}}

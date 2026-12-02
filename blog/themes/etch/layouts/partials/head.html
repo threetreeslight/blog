@@ -9,6 +9,18 @@
         {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}
 
+    <script>
+    (function () {
+        var t;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "dark" && t !== "light") {
+            {{ with .Site.Params.dark }}{{ if eq . "on" }}t = "dark";{{ else if eq . "off" }}t = "light";{{ end }}{{ end }}
+            if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+    })();
+    </script>
+
     {{ $resources := slice -}}
 
     {{ $resources = $resources | append (resources.Get "css/main.css") -}}

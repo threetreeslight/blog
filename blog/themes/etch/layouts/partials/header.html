@@ -9,4 +9,18 @@
             {{- end }}
         </ul>
     </nav>
+    <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <script>
+    (function () {
+        var b = document.getElementById("theme-toggle"), r = document.documentElement;
+        function label() { b.textContent = r.getAttribute("data-theme") === "dark" ? "light" : "dark"; }
+        label();
+        b.addEventListener("click", function () {
+            var t = r.getAttribute("data-theme") === "dark" ? "light" : "dark";
+            r.setAttribute("data-theme", t);
+            try { localStorage.setItem("theme", t); } catch (e) {}
+            label();
+        });
+    })();
+    </script>
 </header>
