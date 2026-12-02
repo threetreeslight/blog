@@ -12,7 +12,7 @@ open http://localhost:1313
 
 ## テーマ
 
-`blog/themes/hemingway2` はリポジトリに直接含めている (submodule ではない)。元リポジトリ (gitlab.com/beli3ver/hemingway2) は取得できなくなったため、GitHub の mirror (heffjos/hemingway2) の `c66fd32` を取り込み、最新の Hugo 向けにテンプレートを修正した。
+`blog/themes/etch` は [LukasJoswiak/etch](https://github.com/LukasJoswiak/etch) (`b304186`) をリポジトリに直接含めている (submodule ではない)。メニューは `blog/config.toml` の `[menu.main]` で管理する。
 
 ## Deploy
 
