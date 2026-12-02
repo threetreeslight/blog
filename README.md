@@ -16,7 +16,7 @@ open http://localhost:1313
 
 ## Deploy
 
-master への push で GitHub Actions (`.github/workflows/deploy.yml`) が `hugo` でビルドし、`blog/public` を GitHub Pages にデプロイする。
+main への push で GitHub Actions (`.github/workflows/deploy.yml`) が `hugo` でビルドし、`blog/public` を GitHub Pages にデプロイする。
 
 初回のみ:
 
